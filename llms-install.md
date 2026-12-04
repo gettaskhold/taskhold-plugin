@@ -51,7 +51,7 @@ Call `taskhold_get_current`. If the account has no plan yet, the reply is a SETU
 For a machine with no browser: the user makes a setup URL in Taskhold > Settings and pastes it to you. Fetch it; it is markdown with an API key and the exact config for your client. Or add a header to the entry above:
 
 ```json
-"headers": { "Authorization": "Bearer atd_sk_..." }
+"headers": { "Authorization": "Bearer YOUR_TASKHOLD_API_KEY" }
 ```
 
 ## How to use it

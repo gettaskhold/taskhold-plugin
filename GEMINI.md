@@ -4,7 +4,7 @@ Taskhold is a hosted task list the user shares with their coding agents, through
 
 ## Setup
 
-- Gemini CLI sends an API key. The extension asks for it when it is installed (a key starting with `atd_sk_`, from Settings > API keys at taskhold.com) and keeps it in the system keychain; change it with `gemini extensions config taskhold`. Without a key every call returns 401 missing_key.
+- Gemini CLI connects with OAuth, no key to copy: run `/mcp auth taskhold` once and finish in the browser. If your browser is signed in to Taskhold you click Allow; if not, it connects right away and the first tool call gives a setup link (7-day trial, or sign in to an account you already have).
 - No account yet: Taskhold is $12 a month or $120 a year after a 7-day trial (card at checkout). Start at https://taskhold.com/checkout?plan=month&code=TASKHOLD-AGENT (20% off the first payment).
 - Full setup guide: https://taskhold.com/for/gemini-cli
 
